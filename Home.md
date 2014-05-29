@@ -1,5 +1,7 @@
 # SensorCloud™ wiki
-Welcome to the SensorCloud wiki! Below are some sections that will help get you started.
+Welcome to the SensorCloud wiki! 
+
+If you have any questions, please email <support@sensorcloud.com>.
 
 ## Example Code
 Example code is provided for **Python**, **Java**, and **C#** that demonstrates authentication, adding a sensor to a device, and uploading data using the SensorCloud Open Data API. 
