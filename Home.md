@@ -13,4 +13,4 @@ Example code is provided for **Python**, **Java**, and **C#** that demonstrates 
 ## LabView
 SensorCloud provides VI's which allow your LabVIEW applications to communicate with SensorCloud. They are designed to work for desktop applications and embedded devices like the **NI CompactRIO**. They make it simple to authorize devices, register sensors, and send data from within your LabView code.
 
-Please see the **[LabVIEW wiki](https://github.com/LordMicrostrain/SensorCloud/wiki/LabView-SDK)** for more information.
+Please see the **[LabVIEW SDK wiki](https://github.com/LordMicrostrain/SensorCloud/wiki/LabView-SDK)** for more information.
