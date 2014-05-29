@@ -3,8 +3,15 @@ Welcome to the SensorCloud wiki!
 
 If you have any questions, please email <support@sensorcloud.com>.
 
+## SDKs
+Software Development Kits are provided that can be used to easily communicate with SensorCloud using the Open Data API.
+
+**[Java SDK](https://github.com/LordMicrostrain/SensorCloud/tree/master/SDK/Java)**
+
+**[C# SDK](https://github.com/LordMicrostrain/SensorCloud/tree/master/SDK/CSharp)**
+
 ## Example Code
-Example code is provided for **Python**, **Java**, and **C#** that demonstrates authentication, adding a sensor to a device, and uploading data using the SensorCloud Open Data API. 
+Example code is provided that demonstrates using the SDKs for authentication, adding a sensor to a device, and uploading data using the SensorCloud Open Data API. 
 
 **[Python Example Code](https://github.com/LordMicrostrain/SensorCloud/tree/master/Example%20Code/Python)**
 
