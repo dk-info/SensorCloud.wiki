@@ -4,7 +4,7 @@ Welcome to the SensorCloud wiki!
 If you have any questions, please email <support@sensorcloud.com>.
 
 ## API ##
-The documentation for out RESTful Web API can be found [here.](API/README.md)
+The documentation for out RESTful Web API can be found [here.](LordMicrostrain/SensorCloud/API/README.md)
 
 ## SDKs
 Software Development Kits are provided that can be used to easily communicate with SensorCloud using the Open Data API.
